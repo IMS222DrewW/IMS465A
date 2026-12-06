@@ -119,6 +119,81 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &188357012
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 188357013}
+  - component: {fileID: 188357015}
+  - component: {fileID: 188357014}
+  m_Layer: 5
+  m_Name: BlockImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &188357013
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188357012}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 847283888}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 967, y: -348}
+  m_SizeDelta: {x: 191.6165, y: 191.6165}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &188357014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188357012}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &188357015
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188357012}
+  m_CullTransparentMesh: 1
 --- !u!1 &274424356
 GameObject:
   m_ObjectHideFlags: 0
@@ -590,7 +665,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 79f64ed6f5d6d374d91c3a0af4070258, type: 2}
+  - {fileID: 2100000, guid: 4ffed2f3c03faeb4da2c6781ca10ead3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -632,8 +707,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.55422, y: 0, z: 0.35779}
-  m_LocalScale: {x: 8.641687, y: 8.641687, z: 8.641687}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 9, y: 9, z: 9}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -671,8 +746,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1016.56714, y: -522.3817}
-  m_SizeDelta: {x: 262.1814, y: 47.3757}
+  m_AnchoredPosition: {x: 1008.82715, y: -526.3345}
+  m_SizeDelta: {x: 246.259, y: 51.7312}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &547605764
 MonoBehaviour:
@@ -694,7 +769,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'StoneBlock
+  m_text: 'Stone Block
 
 '
   m_isRightToLeft: 0
@@ -955,6 +1030,7 @@ RectTransform:
   - {fileID: 1766689874}
   - {fileID: 1280813163}
   - {fileID: 547605763}
+  - {fileID: 188357013}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1525,7 +1601,13 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c452a30a7c82672429b6fc494ed50444, type: 2}
   - {fileID: 11400000, guid: 931dc0c38b77dfc4f92d05b739fefe0a, type: 2}
   - {fileID: 11400000, guid: 33d6e06ba6b2a5b45bd3e2cd346ebfd6, type: 2}
+  - {fileID: 11400000, guid: 3d27b0a181aa606468c75de0a3d5443d, type: 2}
+  - {fileID: 11400000, guid: 8ce34a225de22e04bbf3e6b187a22f61, type: 2}
+  - {fileID: 11400000, guid: d40946000641adb4d9110d06ff4bf395, type: 2}
+  - {fileID: 11400000, guid: a1f97c649f10e6b4cb45d27250242f39, type: 2}
+  - {fileID: 11400000, guid: 8ce34a225de22e04bbf3e6b187a22f61, type: 2}
   blockNameText: {fileID: 547605764}
+  BlockNameImage: {fileID: 188357014}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

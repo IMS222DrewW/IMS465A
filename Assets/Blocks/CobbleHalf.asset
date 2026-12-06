@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bec07a5f033ff048b80c90c3ec4a61f, type: 3}
+  m_Name: CobbleHalf
+  m_EditorClassIdentifier: Assembly-CSharp::Block
+  BlockName: Cobble Half
+  BlockObject: {fileID: 4567015119883489137, guid: aa9d9b4e55ce2f84da171c2ffe1bc444, type: 3}
+  ItemsNeededForBuildingBlock: 
+  AmmountOfItemNeeded: 0
+  BlockSprite: {fileID: -961016797, guid: 272d35828a4266e4db7a81ba2f519596, type: 3}

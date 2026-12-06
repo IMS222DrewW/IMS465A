@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bec07a5f033ff048b80c90c3ec4a61f, type: 3}
   m_Name: HalfSlab
   m_EditorClassIdentifier: Assembly-CSharp::Block
-  BlockName: Halfslab
-  BlockObject: {fileID: 292378097197335610, guid: af319c29395a04749855b0bb2b26dcf4, type: 3}
+  BlockName: Half Slab
+  BlockObject: {fileID: 40317416206260797, guid: 07965bc6e61e18242ac7a2a2e40bc073, type: 3}
   ItemsNeededForBuildingBlock: 
   AmmountOfItemNeeded: 0
+  BlockSprite: {fileID: -2022501943, guid: 55b6f48fc800c7d4fab9f2130086fd25, type: 3}

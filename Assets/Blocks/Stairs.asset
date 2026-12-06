@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bec07a5f033ff048b80c90c3ec4a61f, type: 3}
   m_Name: Stairs
   m_EditorClassIdentifier: Assembly-CSharp::Block
-  BlockName: WoolStairs
-  BlockObject: {fileID: 7318163074623174152, guid: a57b078af442ad841b09365722d2d3a1, type: 3}
+  BlockName: Wool Stairs
+  BlockObject: {fileID: 6562698190289774742, guid: 0decb1f92e7137d4f9e629d99caeea43, type: 3}
   ItemsNeededForBuildingBlock: 
   AmmountOfItemNeeded: 0
+  BlockSprite: {fileID: 964118377, guid: a2f84e8f666e68044bf3c32b7b4d26b8, type: 3}

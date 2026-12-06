@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine.UI;
 [RequireComponent(typeof(CharacterController))]
 
 public class BuildSystem : MonoBehaviour
@@ -12,7 +13,7 @@ public class BuildSystem : MonoBehaviour
     private InputAction interactInput;
     private InputAction rightclickInput;
     private InputAction scrollwheelInput;
-    GameObject lastHighlightedBlock;
+    InteractableBlock lastinteractedblock;
 
     public Color normalColor;
     public Color highlightedColor;
@@ -34,6 +35,7 @@ public class BuildSystem : MonoBehaviour
     int currentBlockIndex = 0;
     Block currentBlock;
     public TMP_Text blockNameText;
+    public Image BlockNameImage;
 
 
     private void Start()
@@ -141,8 +143,14 @@ public class BuildSystem : MonoBehaviour
         }
 
         SetText();
+        SetImage();
 
         Debug.Log("Selected block: " + currentBlock.BlockObject.name);
+    }
+
+    void SetImage()
+    {
+        BlockNameImage.sprite = currentBlock.BlockSprite;
     }
 
     void SetText()
@@ -227,26 +235,32 @@ public class BuildSystem : MonoBehaviour
     {
         if (Physics.Raycast(shootingPoint.position, shootingPoint.forward, out RaycastHit hitInfo, buildDistance))
         {
-            if (hitInfo.transform.tag == "Block")
+            var block = hitInfo.collider.gameObject.GetComponent<InteractableBlock>();
+            if(block != null)
             {
-                if (lastHighlightedBlock == null)
+                if (lastinteractedblock == null)
                 {
-                    lastHighlightedBlock = hitInfo.transform.gameObject;
-                    hitInfo.transform.gameObject.GetComponent<Renderer>().material.color = highlightedColor;
+                    lastinteractedblock = block;
+                    block.SetHighlightedColor(highlightedColor);
                 }
-                else if (lastHighlightedBlock != hitInfo.transform.gameObject)
+                else if (lastinteractedblock != block)
                 {
-                    lastHighlightedBlock.GetComponent<Renderer>().material.color = normalColor;
-                    hitInfo.transform.gameObject.GetComponent<Renderer>().material.color = highlightedColor;
-                    lastHighlightedBlock = hitInfo.transform.gameObject;
+                    Debug.Log("Selecting new block: " + block.gameObject);
+                    lastinteractedblock.SetNormalColor();
+                    lastinteractedblock = block;
+                    block.SetHighlightedColor(highlightedColor);
                 }
             }
-            else if (lastHighlightedBlock != null)
+            else if (lastinteractedblock != null)
             {
-                lastHighlightedBlock.GetComponent<Renderer>().material.color = normalColor;
-                lastHighlightedBlock = null;
+                lastinteractedblock.SetNormalColor();
+                lastinteractedblock = null;
             }
-            
+        }
+        else if (lastinteractedblock != null)
+        {
+            lastinteractedblock.SetNormalColor();
+            lastinteractedblock = null;
         }
     }
 }

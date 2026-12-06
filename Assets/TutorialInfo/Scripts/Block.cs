@@ -8,6 +8,7 @@ public class Block : ScriptableObject
     public GameObject BlockObject;
     public string ItemsNeededForBuildingBlock;
     public int AmmountOfItemNeeded;
+    public Sprite BlockSprite;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bec07a5f033ff048b80c90c3ec4a61f, type: 3}
   m_Name: Stone
   m_EditorClassIdentifier: Assembly-CSharp::Block
-  BlockName: StoneBlock
+  BlockName: Stone Block
   BlockObject: {fileID: 5220391399959781564, guid: afbfa7ff903fef446a6287f216ea1e61, type: 3}
   ItemsNeededForBuildingBlock: Stone
   AmmountOfItemNeeded: 2
+  BlockSprite: {fileID: -1353070089, guid: 257b5397b39bdaa4a9b41a3ac110f605, type: 3}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bec07a5f033ff048b80c90c3ec4a61f, type: 3}
+  m_Name: WoodStair
+  m_EditorClassIdentifier: Assembly-CSharp::Block
+  BlockName: Wood Stair
+  BlockObject: {fileID: 1308538440526517599, guid: ab35da651b8d3c94f9172b191760976b, type: 3}
+  ItemsNeededForBuildingBlock: 
+  AmmountOfItemNeeded: 0
+  BlockSprite: {fileID: -2022501943, guid: 55b6f48fc800c7d4fab9f2130086fd25, type: 3}
