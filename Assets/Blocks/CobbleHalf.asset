@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: CobbleHalf
   m_EditorClassIdentifier: Assembly-CSharp::Block
   BlockName: Cobble Half
-  BlockObject: {fileID: 4567015119883489137, guid: aa9d9b4e55ce2f84da171c2ffe1bc444, type: 3}
+  BlockObject: {fileID: 8948940392595929382, guid: f52f46163912cce40b6158b6004a2d03, type: 3}
   ItemsNeededForBuildingBlock: 
   AmmountOfItemNeeded: 0
   BlockSprite: {fileID: -961016797, guid: 272d35828a4266e4db7a81ba2f519596, type: 3}

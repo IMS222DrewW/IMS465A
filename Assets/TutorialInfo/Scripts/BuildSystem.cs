@@ -18,7 +18,7 @@ public class BuildSystem : MonoBehaviour
     public Color normalColor;
     public Color highlightedColor;
 
-    [SerializeField] private float holdDuration = 2f;
+    [SerializeField] private float holdDuration = 1f;
     private float holdTimer = 0f;
     private bool actionTriggered = false;
 
